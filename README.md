@@ -1,87 +1,47 @@
-<p>
-<a href="https://wdest.github.io/wdest/">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg" />
-    <img src="./assets/hero-desktop.svg" width="100%" alt="Desttex. Qururam: veb tətbiqlər, mobil tətbiqlər, təhsil platformaları, interaktiv təcrübələr." />
-  </picture>
-</a>
+<h1 align="center">Abulfazl Gasimzada</h1>
+
+<p align="center">
+  <b>Olympiad Mathematics & Logic Teacher · Full-Stack Developer</b><br />
+  <sub>Desttex · Baku, Azerbaijan 🇦🇿</sub>
 </p>
 
 <p align="center">
-  <a href="https://wdest.github.io/wdest/"><img src="./assets/cta.svg" width="420" alt="İnteraktiv saytı aç: wdest.github.io/wdest" /></a>
+  <a href="mailto:qasimzade.1806@gmail.com"><img src="https://img.shields.io/badge/Email-qasimzade.1806%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/gasimzadaabulfazl/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/desttex"><img src="https://img.shields.io/badge/Telegram-Message-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://www.instagram.com/desttex.me/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-<p align="center">
-  <a href="https://moc.com.az/">MOC</a> &nbsp;·&nbsp;
-  <a href="https://woc-fawn-kappa.vercel.app/">WOC</a> &nbsp;·&nbsp;
-  <a href="https://imtahan.desttex.me/">İmtahan</a> &nbsp;·&nbsp;
-  <a href="https://to-do-ebon-sigma.vercel.app/">Nilufər</a>
-</p>
+---
 
-## Layihələr
+### About
 
-<p>
-<a href="https://moc.com.az/">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/card-moc-mobile.svg" />
-    <img src="./assets/card-moc-desktop.svg" width="100%" alt="MOC — təhsil, imtahan qeydiyyatı və nəticə platforması. Next.js, React Native, Supabase." />
-  </picture>
-</a>
-</p>
+I teach olympiad mathematics and logic to school students, and I build the software I wish my students had.
+My work sits where teaching meets engineering: exam platforms, olympiad training tools, and apps that make
+practice measurable instead of guesswork.
 
-<p>
-<a href="https://woc-fawn-kappa.vercel.app/">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/card-woc-mobile.svg" />
-    <img src="./assets/card-woc-desktop.svg" width="100%" alt="WOC — üçdilli olimpiada hazırlığı və interaktiv öyrənmə. JavaScript, Supabase, esbuild." />
-  </picture>
-</a>
-</p>
+- **Teaching:** olympiad mathematics, logical reasoning, problem-solving strategy
+- **Building:** web and mobile apps for education, from idea to production
+- **Focus:** clear explanations, honest feedback, and tools that save students and teachers time
 
-<p>
-<a href="https://imtahan.desttex.me/">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/card-imtahan-mobile.svg" />
-    <img src="./assets/card-imtahan-desktop.svg" width="100%" alt="İmtahan — universitet fənləri üçün interaktiv sınaq və nəticə sistemi. JavaScript, localStorage, Vercel." />
-  </picture>
-</a>
-</p>
+### Selected Projects
 
-<p>
-<a href="https://to-do-ebon-sigma.vercel.app/">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/card-nilufer-mobile.svg" />
-    <img src="./assets/card-nilufer-desktop.svg" width="100%" alt="Nilufər — şəxsi tapşırıq tətbiqi, Google hesabı ilə giriş. Next.js, Supabase, Web Push." />
-  </picture>
-</a>
-</p>
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**MOC**](https://moc.com.az/) | Education platform for exam registration and results, with web and mobile clients | Next.js · React Native · Supabase |
+| [**WOC**](https://woc-fawn-kappa.vercel.app/) | Trilingual olympiad preparation and interactive learning | JavaScript · Supabase · esbuild |
+| [**İmtahan**](https://imtahan.desttex.me/) | Practice-test and scoring system for university courses | JavaScript · Vercel |
+| [**Nilufər**](https://to-do-ebon-sigma.vercel.app/) | Personal task manager with Google sign-in and push reminders | Next.js · Supabase · Web Push |
 
-## Stack
+### Tech Stack
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg" />
-  <img src="./assets/stack-desktop.svg" width="100%" alt="Stack: TypeScript, JavaScript, React, Next.js, React Native, Expo, Node.js, Supabase, PostgreSQL, Tailwind CSS, Framer Motion, Three.js, React Three Fiber, Gemini API, OpenAI API, Vercel, Docker, Nginx, GitHub Actions, Playwright, esbuild, Web Push, IndexedDB, Python." />
-</picture>
+**Languages:** TypeScript, JavaScript, Python, SQL<br />
+**Frontend & Mobile:** React, Next.js, React Native, Expo, Tailwind CSS<br />
+**Backend & Data:** Node.js, Supabase, PostgreSQL<br />
+**AI:** Gemini API, OpenAI API<br />
+**DevOps & Testing:** Vercel, Docker, Nginx, GitHub Actions, Playwright
 
-<details>
-<summary><b>Tam siyahı</b></summary>
-<br />
+### Get in Touch
 
-| Sahə | Alətlər |
-| --- | --- |
-| Dillər | TypeScript · JavaScript · HTML · CSS · SQL · Python |
-| Veb və mobil | React · Next.js · React Native · Expo · React Navigation · i18next |
-| Backend və məlumat | Node.js · Supabase · PostgreSQL · Supabase Auth · IndexedDB · localStorage · Web Push |
-| İnterfeys və 3D | Tailwind CSS · Framer Motion · Lenis · Three.js · React Three Fiber · Drei · Recharts |
-| Süni intellekt və sənədlər | Gemini API · OpenAI API · React PDF · PDF-lib · XLSX |
-| Yayım və keyfiyyət | Git / GitHub · Vercel · Docker · Nginx · GitHub Actions · esbuild · Playwright · PGlite · ESLint |
-
-</details>
-
-<br />
-
-<p align="center">
-  <img src="./assets/loop.svg" width="560" alt="build. refine. repeat." />
-</p>
-
-<p align="center"><sub>DESTTEX &nbsp;·&nbsp; WDEST</sub></p>
+Open to tutoring olympiad students, collaborating on education technology, and freelance web or mobile work.
+The fastest way to reach me is by [email](mailto:qasimzade.1806@gmail.com).
