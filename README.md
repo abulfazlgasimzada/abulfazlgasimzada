@@ -16,14 +16,28 @@
 
 ### About
 
-I teach olympiad mathematics and logic to school students, and I build the software I wish my students had.
-My work sits where teaching meets engineering: exam platforms, olympiad training tools, and apps that make
-practice measurable instead of guesswork.
+I'm a maths teacher. Most of my week goes to preparing school students for mathematics and logic
+olympiads, and over the years more than 100 of them have won medals. I started writing software
+because my own classes needed it: a way to run mock exams, get results out quickly, and see which
+topics a student keeps getting wrong. Everything below grew out of that.
 
-- **Results:** 100+ of my students have won medals in mathematics and logic olympiads
-- **Teaching:** olympiad mathematics, logical reasoning, problem-solving strategy
-- **Building:** web and mobile apps for education, from idea to production
-- **Focus:** clear explanations, honest feedback, and tools that save students and teachers time
+- **Teaching:** olympiad mathematics, logical reasoning, problem solving
+- **Building:** web, mobile and desktop apps for students and teachers
+
+### Research Interests
+
+I'm preparing to study Educational Technology at master's level. The questions I want to work on
+come from my classroom:
+
+- **Assessment and learning analytics.** What do mock-exam results actually say about a student?
+  My first step is item response theory on anonymised MOC exam data, to measure how hard each
+  problem really is.
+- **Adaptive practice.** Picking the next problem from what a student already knows (knowledge
+  tracing) instead of giving everyone the same worksheet.
+- **AI hints that don't do the work.** When a language model gives step-by-step hints, does the
+  student get better at solving problems, or just better at asking for hints?
+- **Learning in Azerbaijani.** Most AI-in-education research is in English or Chinese. My students
+  learn in Azerbaijani, Russian and English, and I want to know how well these tools work for them.
 
 ### Featured
 
@@ -93,5 +107,5 @@ and gives AI feedback on Writing tasks.
 
 ### Get in Touch
 
-Open to tutoring olympiad students, collaborating on education technology, and freelance web or mobile work.
+Open to research collaboration in education technology, tutoring olympiad students, and web or mobile work.
 The fastest way to reach me is by [email](mailto:qasimzade.1806@gmail.com).
