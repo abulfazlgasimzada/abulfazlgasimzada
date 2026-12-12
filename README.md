@@ -20,6 +20,7 @@ I teach olympiad mathematics and logic to school students, and I build the softw
 My work sits where teaching meets engineering: exam platforms, olympiad training tools, and apps that make
 practice measurable instead of guesswork.
 
+- **Results:** 100+ of my students have won medals in mathematics and logic olympiads
 - **Teaching:** olympiad mathematics, logical reasoning, problem-solving strategy
 - **Building:** web and mobile apps for education, from idea to production
 - **Focus:** clear explanations, honest feedback, and tools that save students and teachers time
@@ -41,6 +42,10 @@ and gives AI feedback on Writing tasks.
 </p>
 
 <sub>Electron · React · TypeScript · Gemini API · GitHub Actions · macOS & Windows</sub>
+
+<p align="center">
+  <a href="https://bandwise.desttex.me"><img src="https://raw.githubusercontent.com/wdest/ielts-app/main/docs/readme/demo.gif" width="720" alt="Bandwise demo: open a test, answer, highlight, check answers and see the result" /></a>
+</p>
 
 ### Selected Projects
 
