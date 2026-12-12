@@ -24,6 +24,20 @@ practice measurable instead of guesswork.
 - **Building:** web and mobile apps for education, from idea to production
 - **Focus:** clear explanations, honest feedback, and tools that save students and teachers time
 
+### Featured: Bandwise
+
+**[Bandwise](https://bandwise.desttex.me)** is a free, open-source desktop app for IELTS Listening, Reading and Writing practice,
+built for students who can't afford paid preparation courses. It runs full timed exams offline, keeps a history of every attempt,
+and gives AI feedback on Writing tasks.
+
+<p>
+  <a href="https://bandwise.desttex.me"><img src="https://img.shields.io/badge/Website-bandwise.desttex.me-111827?style=flat-square" alt="Website" /></a>
+  <a href="https://github.com/wdest/ielts-app/releases/latest"><img src="https://img.shields.io/github/v/release/wdest/ielts-app?style=flat-square&label=Download" alt="Latest release" /></a>
+  <a href="https://github.com/wdest/ielts-app"><img src="https://img.shields.io/github/stars/wdest/ielts-app?style=flat-square" alt="Stars" /></a>
+</p>
+
+<sub>Electron · React · TypeScript · Gemini API · GitHub Actions · macOS & Windows</sub>
+
 ### Selected Projects
 
 | Project | What it is | Built with |
