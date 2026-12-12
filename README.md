@@ -39,14 +39,14 @@ and gives AI feedback on Writing tasks.
 
 <p>
   <a href="https://bandwise.desttex.me"><img src="https://img.shields.io/badge/Website-bandwise.desttex.me-111827?style=flat-square" alt="Website" /></a>
-  <a href="https://github.com/wdest/ielts-app/releases/latest"><img src="https://img.shields.io/github/v/release/wdest/ielts-app?style=flat-square&label=Download" alt="Latest release" /></a>
-  <a href="https://github.com/wdest/ielts-app"><img src="https://img.shields.io/github/stars/wdest/ielts-app?style=flat-square" alt="Stars" /></a>
+  <a href="https://github.com/abulfazlgasimzada/ielts-app/releases/latest"><img src="https://img.shields.io/github/v/release/abulfazlgasimzada/ielts-app?style=flat-square&label=Download" alt="Latest release" /></a>
+  <a href="https://github.com/abulfazlgasimzada/ielts-app"><img src="https://img.shields.io/github/stars/abulfazlgasimzada/ielts-app?style=flat-square" alt="Stars" /></a>
 </p>
 
 <sub>Electron · React · TypeScript · Gemini API · GitHub Actions · macOS & Windows</sub>
 
 <p align="center">
-  <a href="https://bandwise.desttex.me"><img src="https://raw.githubusercontent.com/wdest/ielts-app/main/docs/readme/demo.gif" width="720" alt="Bandwise demo: open a test, answer, highlight, check answers and see the result" /></a>
+  <a href="https://bandwise.desttex.me"><img src="https://raw.githubusercontent.com/abulfazlgasimzada/ielts-app/main/docs/readme/demo.gif" width="720" alt="Bandwise demo: open a test, answer, highlight, check answers and see the result" /></a>
 </p>
 
 #### MOC
