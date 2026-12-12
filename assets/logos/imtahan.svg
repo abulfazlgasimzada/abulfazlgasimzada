@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="İmtahan">
+  <rect width="256" height="256" rx="56" fill="#0F172A"/>
+  <rect x="70" y="56" width="116" height="148" rx="14" fill="none" stroke="#E2E8F0" stroke-width="12"/>
+  <path d="M96 96h64M96 124h64M96 152h36" stroke="#94A3B8" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="178" cy="182" r="34" fill="#22C55E"/>
+  <path d="M163 182l10 10 20-21" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

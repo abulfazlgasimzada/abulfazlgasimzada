@@ -26,9 +26,13 @@ practice measurable instead of guesswork.
 
 ### Featured: Bandwise
 
+<a href="https://bandwise.desttex.me"><img src="./assets/logos/bandwise.svg" width="72" align="left" alt="Bandwise logo" /></a>
+
 **[Bandwise](https://bandwise.desttex.me)** is a free, open-source desktop app for IELTS Listening, Reading and Writing practice,
 built for students who can't afford paid preparation courses. It runs full timed exams offline, keeps a history of every attempt,
 and gives AI feedback on Writing tasks.
+
+<br clear="left" />
 
 <p>
   <a href="https://bandwise.desttex.me"><img src="https://img.shields.io/badge/Website-bandwise.desttex.me-111827?style=flat-square" alt="Website" /></a>
@@ -40,20 +44,20 @@ and gives AI feedback on Writing tasks.
 
 ### Selected Projects
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [**MOC**](https://moc.com.az/) | Education platform for exam registration and results, with web and mobile clients | Next.js · React Native · Supabase |
-| [**WOC**](https://woc-fawn-kappa.vercel.app/) | Trilingual olympiad preparation and interactive learning | JavaScript · Supabase · esbuild |
-| [**İmtahan**](https://imtahan.desttex.me/) | Practice-test and scoring system for university courses | JavaScript · Vercel |
-| [**Nilufər**](https://to-do-ebon-sigma.vercel.app/) | Personal task manager with Google sign-in and push reminders | Next.js · Supabase · Web Push |
+| | Project | What it is | Built with |
+| :---: | --- | --- | --- |
+| <a href="https://moc.com.az/"><img src="./assets/logos/moc.png" width="48" alt="MOC logo" /></a> | [**MOC**](https://moc.com.az/) | Education platform for exam registration and results, with web and mobile clients | Next.js · React Native · Supabase |
+| <a href="https://woc-fawn-kappa.vercel.app/"><img src="./assets/logos/woc.png" width="48" alt="WOC logo" /></a> | [**WOC**](https://woc-fawn-kappa.vercel.app/) | Trilingual olympiad preparation and interactive learning | JavaScript · Supabase · esbuild |
+| <a href="https://imtahan.desttex.me/"><img src="./assets/logos/imtahan.svg" width="48" alt="İmtahan logo" /></a> | [**İmtahan**](https://imtahan.desttex.me/) | Practice-test and scoring system for university courses | JavaScript · Vercel |
+| <a href="https://to-do-ebon-sigma.vercel.app/"><img src="./assets/logos/nilufer.png" width="48" alt="Nilufər logo" /></a> | [**Nilufər**](https://to-do-ebon-sigma.vercel.app/) | Personal task manager with Google sign-in and push reminders | Next.js · Supabase · Web Push |
 
 ### Tech Stack
 
-**Languages:** TypeScript, JavaScript, Python, SQL<br />
-**Frontend & Mobile:** React, Next.js, React Native, Expo, Tailwind CSS<br />
-**Backend & Data:** Node.js, Supabase, PostgreSQL<br />
-**AI:** Gemini API, OpenAI API<br />
-**DevOps & Testing:** Vercel, Docker, Nginx, GitHub Actions, Playwright
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,electron,tailwind,nodejs,supabase,postgres,docker,nginx,githubactions,vercel&perline=7" alt="TypeScript, JavaScript, Python, React, Next.js, Electron, Tailwind CSS, Node.js, Supabase, PostgreSQL, Docker, Nginx, GitHub Actions, Vercel" />
+</p>
+
+<sub>Also: React Native · Expo · Gemini API · OpenAI API · Playwright</sub>
 
 ### Get in Touch
 
