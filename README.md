@@ -25,7 +25,9 @@ practice measurable instead of guesswork.
 - **Building:** web and mobile apps for education, from idea to production
 - **Focus:** clear explanations, honest feedback, and tools that save students and teachers time
 
-### Featured: Bandwise
+### Featured
+
+#### Bandwise
 
 <a href="https://bandwise.desttex.me"><img src="./assets/logos/bandwise.svg" width="72" align="left" alt="Bandwise logo" /></a>
 
@@ -47,14 +49,39 @@ and gives AI feedback on Writing tasks.
   <a href="https://bandwise.desttex.me"><img src="https://raw.githubusercontent.com/wdest/ielts-app/main/docs/readme/demo.gif" width="720" alt="Bandwise demo: open a test, answer, highlight, check answers and see the result" /></a>
 </p>
 
-### Selected Projects
+#### MOC
+
+<a href="https://moc.com.az/"><img src="./assets/logos/moc.png" width="72" align="left" alt="MOC logo" /></a>
+
+**[MOC — Main Olympic Center](https://moc.com.az/)** is an olympiad education platform: online mock exams, exam registration and published results, with a web app and a React Native mobile app for students and parents.
+
+<br clear="left" />
+
+<sub>Next.js · React Native · Expo · Supabase · PostgreSQL</sub>
+
+<p align="center">
+  <a href="https://moc.com.az/"><img src="./assets/demos/moc.gif" width="720" alt="MOC website: hero, live mock exams, courses and results" /></a>
+</p>
+
+#### WOC
+
+<a href="https://woc-fawn-kappa.vercel.app/"><img src="./assets/logos/woc.png" width="72" align="left" alt="WOC logo" /></a>
+
+**[WOC — World Olympiad Community](https://woc-fawn-kappa.vercel.app/)** takes students from zero to olympiad thinking in Azerbaijani, Russian and English: topics, worked problems, quizzes, interactive labs and an olympiad catalogue.
+
+<br clear="left" />
+
+<sub>JavaScript · Supabase · esbuild · i18n</sub>
+
+<p align="center">
+  <a href="https://woc-fawn-kappa.vercel.app/"><img src="./assets/demos/woc.gif" width="720" alt="WOC website: learning paths, olympiad catalogue and interactive sections" /></a>
+</p>
+
+### More Projects
 
 | | Project | What it is | Built with |
 | :---: | --- | --- | --- |
-| <a href="https://moc.com.az/"><img src="./assets/logos/moc.png" width="48" alt="MOC logo" /></a> | [**MOC**](https://moc.com.az/) | Education platform for exam registration and results, with web and mobile clients | Next.js · React Native · Supabase |
-| <a href="https://woc-fawn-kappa.vercel.app/"><img src="./assets/logos/woc.png" width="48" alt="WOC logo" /></a> | [**WOC**](https://woc-fawn-kappa.vercel.app/) | Trilingual olympiad preparation and interactive learning | JavaScript · Supabase · esbuild |
 | <a href="https://imtahan.desttex.me/"><img src="./assets/logos/imtahan.svg" width="48" alt="İmtahan logo" /></a> | [**İmtahan**](https://imtahan.desttex.me/) | Practice-test and scoring system for university courses | JavaScript · Vercel |
-| <a href="https://to-do-ebon-sigma.vercel.app/"><img src="./assets/logos/nilufer.png" width="48" alt="Nilufər logo" /></a> | [**Nilufər**](https://to-do-ebon-sigma.vercel.app/) | Personal task manager with Google sign-in and push reminders | Next.js · Supabase · Web Push |
 
 ### Tech Stack
 
