@@ -105,6 +105,15 @@ and gives AI feedback on Writing tasks.
 
 <sub>Also: React Native · Expo · Gemini API · OpenAI API · Playwright</sub>
 
+### Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abulfazlgasimzada/abulfazlgasimzada/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/abulfazlgasimzada/abulfazlgasimzada/output/github-snake.svg" alt="A snake eating my GitHub contribution graph" />
+  </picture>
+</p>
+
 ### Get in Touch
 
 Open to research collaboration in education technology, tutoring olympiad students, and web or mobile work.
